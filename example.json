@@ -1,0 +1,22 @@
+{
+  "model": "demo-model",
+  "prompt": "Say hello.",
+  "max_tokens": 64,
+  "repeats": 2,
+  "fixture": [
+    {
+      "done": true,
+      "eval_count": 10,
+      "eval_duration": 1000000000,
+      "prompt_eval_count": 5,
+      "prompt_eval_duration": 500000000
+    },
+    {
+      "done": true,
+      "eval_count": 12,
+      "eval_duration": 1000000000,
+      "prompt_eval_count": 5,
+      "prompt_eval_duration": 500000000
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# UnlimitedBD LLM Benchmark Engine
+
+> Measure actual bounded Ollama generation requests and summarize reported prompt processing and generation throughput separately.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Explicit model, short prompt, repeat count and maximum generated tokens; fixture responses or approved Ollama origin.
+
+Outputs: Per-run reported token counts, generation and prompt tokens/second and median metrics.
+
+Limits: Actual execution may consume GPU/CPU resources and load a model; it is opt-in and not performed against production in testing. No model pulls, model management, hardware ranking or uncontrolled concurrency. Metrics are server-reported.
